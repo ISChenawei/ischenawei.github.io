@@ -104,7 +104,7 @@ redirect_from:
 <div class="experience-item">
   <div class="experience-heading">
     <img src="/assets/logo/logo.svg" alt="Huawei logo">
-    <div><div class="experience-title"><strong>Huawei Technologies Co., Ltd.</strong> <time class="experience-date">Jul 2026 &ndash; Sep 2026</time></div><span>AI Agent / Software Development Intern · Consumer Business Group</span></div>
+    <div><strong class="experience-title">Huawei Technologies Co., Ltd.&nbsp;&nbsp;&nbsp; Jul 2026 &ndash; Sep 2026</strong><span>AI Agent / Software Development Intern · Consumer Business Group</span></div>
   </div>
 </div>
 

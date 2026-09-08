@@ -243,9 +243,8 @@ body { letter-spacing: 0; }
 .experience-heading { display: flex; align-items: center; gap: 1rem; }
 .experience-heading img { width: 118px; height: 36px; object-fit: contain; object-position: left center; }
 .experience-heading > div { flex: 1; min-width: 0; }
-.experience-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 1.25rem; }
 .experience-heading strong { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1rem; }
-.experience-heading .experience-date { margin-left: auto; font-family: Arial, Helvetica, sans-serif; font-size: 0.75rem; font-weight: 400; color: #687078; white-space: nowrap; }
+.experience-heading .experience-title { white-space: nowrap; }
 .experience-heading span { display: block; margin-top: 0.12rem; color: var(--accent); font-size: 0.8rem; font-weight: 700; }
 .experience-item ul { margin-top: 0.75rem; }
 .experience-item li { margin-bottom: 0.38rem; }
