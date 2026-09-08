@@ -104,7 +104,7 @@ redirect_from:
 <div class="experience-item">
   <div class="experience-heading">
     <img src="/assets/logo/logo.svg" alt="Huawei logo">
-    <div><strong>Huawei Technologies Co., Ltd.</strong><span>AI Agent / Software Development Intern · Consumer Business Group</span></div>
+    <div><strong>Huawei Technologies Co., Ltd.<time class="experience-date">2026年7月–2026年9月</time></strong><span>AI Agent / Software Development Intern · Consumer Business Group</span></div>
   </div>
 </div>
 
