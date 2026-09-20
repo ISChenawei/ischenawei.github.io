@@ -10,7 +10,7 @@ redirect_from:
 <div class="about-intro">
   <div class="about-copy">
     <p class="intro-lead">I am <strong>Zhongwei Chen (陈中伟)</strong>, an M.S. student in Aerospace Science and Technology at <a href="http://www.xjtu.edu.cn/">Xi’an Jiaotong University</a>.</p>
-    <p>My research interests include <strong>computer vision</strong>, <strong>cross-view and multimodal learning</strong>, <strong>UAV navigation and localization</strong>, <strong>continual learning</strong>, <strong>spiking neural networks and efficient visual computing</strong>, and <strong>person re-identification</strong>.</p>
+    <p>My research interests include <strong>computer vision</strong>, <strong>multimodal learning</strong>, <strong>visual localization</strong>, and <strong>efficient visual computing</strong>.</p>
     <p>I conduct my research under the supervision of Prof. <a href="https://scholar.google.com/citations?user=t2JLE8EAAAAJ&hl=zh-CN">Zhaoxu Yang</a> and Prof. <a href="https://scholar.google.com/citations?user=ZUBNc3sAAAAJ&hl=zh-CN">Haijun Rong</a> at Xi’an Jiaotong University, and Prof. <a href="https://scholar.google.com/citations?user=qCfE--MAAAAJ&hl=zh-CN">Guoqi Li</a> at the Institute of Automation, Chinese Academy of Sciences. Before joining XJTU, I received my B.S. degree from the <a href="https://www.cauc.edu.cn/zhv5/">Civil Aviation University of China</a>, under the guidance of Prof. <a href="https://www.cauc.edu.cn/ddxy/info/1188/1516.htm">Hongying Zhang</a>.</p>
   </div>
 </div>
@@ -19,10 +19,10 @@ redirect_from:
 
 <div class="news-list">
   <div class="news-item"><time><span>Jul</span><span>2026</span></time><p>We released <strong>GeoMFD</strong>, a continual drone-view geo-localization framework with geometry-aware adaptation and margin-field distillation, on <strong>arXiv</strong>. <a href="https://arxiv.org/abs/2607.25788">Paper</a></p></div>
-  <div class="news-item"><time><span>Jul</span><span>2026</span></time><p>Our paper <strong>SpikeViMFormer</strong> was accepted by <strong>IEEE Transactions on Circuits and Systems for Video Technology</strong>. <a href="https://ieeexplore.ieee.org/document/11622533">Paper</a> · <a href="https://github.com/ISChenawei/SpikeViMFormer">Code</a></p></div>
-  <div class="news-item"><time><span>May</span><span>2026</span></time><p>Our paper <strong>DMNIL</strong> was accepted by <strong>IEEE Transactions on Neural Networks and Learning Systems</strong>. <a href="https://ieeexplore.ieee.org/document/11540350">Paper</a> · <a href="https://github.com/ISChenawei/DMNIL">Code</a></p></div>
-  <div class="news-item"><time><span>Apr</span><span>2026</span></time><p>Our paper <strong>CDIKTNet</strong> was accepted by <strong>IEEE Transactions on Multimedia</strong>. <a href="https://ieeexplore.ieee.org/document/11622851">Paper</a> · <a href="https://github.com/ISChenawei/CDIKTNet">Code</a></p></div>
-  <div class="news-item"><time><span>May</span><span>2025</span></time><p>Our paper <strong>MEAN</strong> was accepted by <strong>IEEE Transactions on Geoscience and Remote Sensing</strong>. <a href="https://ieeexplore.ieee.org/document/11010144">Paper</a> · <a href="https://github.com/ISChenawei/MEAN">Code</a></p></div>
+  <div class="news-item"><time><span>Jul</span><span>2026</span></time><p>One paper was accepted by <strong>TCSVT</strong>. <a href="https://ieeexplore.ieee.org/document/11622533">Paper</a> · <a href="https://github.com/ISChenawei/SpikeViMFormer">Code</a></p></div>
+  <div class="news-item"><time><span>May</span><span>2026</span></time><p>One paper was accepted by <strong>TNNLS</strong>. <a href="https://ieeexplore.ieee.org/document/11540350">Paper</a> · <a href="https://github.com/ISChenawei/DMNIL">Code</a></p></div>
+  <div class="news-item"><time><span>Apr</span><span>2026</span></time><p>One paper was accepted by <strong>TMM</strong>. <a href="https://ieeexplore.ieee.org/document/11622851">Paper</a> · <a href="https://github.com/ISChenawei/CDIKTNet">Code</a></p></div>
+  <div class="news-item"><time><span>May</span><span>2025</span></time><p>One paper was accepted by <strong>TGRS</strong>. <a href="https://ieeexplore.ieee.org/document/11010144">Paper</a> · <a href="https://github.com/ISChenawei/MEAN">Code</a></p></div>
 </div>
 
 <section id="publications" class="home-section publications-section">
@@ -97,6 +97,7 @@ redirect_from:
 <div class="service-list">
   <div class="service-item"><span>Reviewer</span><strong>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</strong></div>
   <div class="service-item"><span>Reviewer</span><strong>IEEE Transactions on Geoscience and Remote Sensing (TGRS)</strong></div>
+  <div class="service-item"><span>Reviewer</span><strong>Pattern Recognition</strong></div>
 </div>
 
 ## 💼 Experience
