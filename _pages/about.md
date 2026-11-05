@@ -18,10 +18,13 @@ redirect_from:
 ## 🔥 News
 
 <div class="news-list">
+  <div class="news-item"><time><span>Oct</span><span>2026</span></time><p><strong>Ranked 2nd / 165 (Top 2%)</strong> and received the <strong>National Scholarship for Graduate Students</strong> 🇨🇳 at Xi’an Jiaotong University.</p></div>
+  <div class="news-item"><time><span>Oct</span><span>2026</span></time><p>Named an <strong>Outstanding Graduate Student at XJTU</strong>, one of only 15 master’s students selected university-wide.</p></div>
   <div class="news-item"><time><span>Jul</span><span>2026</span></time><p>We released <strong>GeoMFD</strong>, a continual drone-view geo-localization framework with geometry-aware adaptation and margin-field distillation, on <strong>arXiv</strong>. <a href="https://arxiv.org/abs/2607.25788">Paper</a></p></div>
   <div class="news-item"><time><span>Jul</span><span>2026</span></time><p>One paper was accepted by <strong>TCSVT</strong>. <a href="https://ieeexplore.ieee.org/document/11622533">Paper</a> · <a href="https://github.com/ISChenawei/SpikeViMFormer">Code</a></p></div>
   <div class="news-item"><time><span>May</span><span>2026</span></time><p>One paper was accepted by <strong>TNNLS</strong>. <a href="https://ieeexplore.ieee.org/document/11540350">Paper</a> · <a href="https://github.com/ISChenawei/DMNIL">Code</a></p></div>
   <div class="news-item"><time><span>Apr</span><span>2026</span></time><p>One paper was accepted by <strong>TMM</strong>. <a href="https://ieeexplore.ieee.org/document/11622851">Paper</a> · <a href="https://github.com/ISChenawei/CDIKTNet">Code</a></p></div>
+  <div class="news-item"><time><span>Oct</span><span>2025</span></time><p><strong>Ranked 3rd / 223 (Top 2%)</strong> and received the <strong>National Scholarship for Graduate Students</strong> 🇨🇳 at Xi’an Jiaotong University.</p></div>
   <div class="news-item"><time><span>May</span><span>2025</span></time><p>One paper was accepted by <strong>TGRS</strong>. <a href="https://ieeexplore.ieee.org/document/11010144">Paper</a> · <a href="https://github.com/ISChenawei/MEAN">Code</a></p></div>
 </div>
 
@@ -115,8 +118,10 @@ redirect_from:
   <div class="awards-group">
     <h3>Academic Standing & Honors</h3>
     <ul class="honors-list">
-      <li><time>Graduate</time><span><strong>Ranked 3rd / 223 (Top 2%)</strong> in the School of Aerospace Engineering at XJTU</span></li>
-      <li><time>2025</time><span>🇨🇳 <strong>National Scholarship</strong>, Second-Class Freshman Scholarship, and Outstanding Graduate Student, XJTU</span></li>
+      <li><time>Oct 2026</time><span><strong>Ranked 2nd / 165 (Top 2%)</strong> and 🇨🇳 <strong>National Scholarship for Graduate Students</strong>, XJTU</span></li>
+      <li><time>Oct 2026</time><span>🏆 <strong>Outstanding Graduate Student at XJTU</strong>, one of only 15 master’s students selected university-wide</span></li>
+      <li><time>Oct 2025</time><span><strong>Ranked 3rd / 223 (Top 2%)</strong> and 🇨🇳 <strong>National Scholarship for Graduate Students</strong>, XJTU</span></li>
+      <li><time>2025</time><span><strong>Second-Class Freshman Scholarship</strong> and <strong>Outstanding Graduate Student</strong>, XJTU</span></li>
       <li><time>Undergrad</time><span><strong>Ranked 1st / 116</strong> in the Automation program and <strong>1st / 986</strong> for graduate recommendation in the College of Electronic Information and Automation at CAUC</span></li>
       <li><time>2024</time><span>🇨🇳 <strong>National Scholarship</strong>, First-Class Academic Scholarship, Outstanding Graduate Representative, Outstanding Student, and Outstanding Thesis, CAUC</span></li>
       <li><time>2023</time><span>🇨🇳 <strong>National Scholarship</strong>, First-Class Academic Scholarship, Innovation & Entrepreneurship Scholarship, and Outstanding Student</span></li>
